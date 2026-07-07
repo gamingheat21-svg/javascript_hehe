@@ -1,3 +1,12 @@
+the main point to add in it like there is a async and await so there is like that we use async for mostly ascync function handling , so async return us a promise and await return us  a unwrap value from that promise like
+you had requested a db connection or a fetch cammand it will return a promise in usually case so await just unwarp that value from promise and give it and if it is does not return a promise it automatiucally like give 
+resolve value and async will later give you a promise
+
+
+
+
+
+
 // async function getdata(){
 //     let a = 2;
 //     setTimeout(()=>{
@@ -10,7 +19,6 @@
     var a = "aryan";
 }
 console.log(a);
-
 
 // let ab = getdata();
 // console.log(ab);
