@@ -3,6 +3,8 @@ you had requested a db connection or a fetch cammand it will return a promise in
 resolve value and async will later give you a promise
 
 
+and leter to handle the promise from the async you could use the .then() like other promise or you could use the await for further use
+
 
 
 
